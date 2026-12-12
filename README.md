@@ -1,1 +1,1 @@
-# Boatloads of physics derivations turned into simple plug and chug code
+# physics derivations coded into simple calculators
